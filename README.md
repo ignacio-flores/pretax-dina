@@ -1,12 +1,12 @@
 # pretax-dina
 
-This repository archives the code regional coordinators used to produce historical pretax national income series. In this first phase, give each region one self-contained folder for its code and run instructions. Keep the existing code layout wherever possible.
+This repository gathers the code regional coordinators use to produce pretax national income series. In this first phase of integration, give each region one self-contained folder for code and run instructions. 
 
 ## Organize your contribution
 
-- **Inputs.** Keep all inputs for your region in a single Dropbox folder and out of Git. Record the Dropbox location and the path inside the regional folder so another contributor can copy the entire input folder into their checkout in one step. Consolidate scattered inputs if needed.
+- **Inputs.** Keep all inputs for your region in a single Dropbox folder and out of Git (store in W2ID/data_inputs/pretax-dina/region). Organize the regional folder so another contributor can copy the entire input folder into their local at once. Consolidate scattered inputs if needed.
 - **Intermediate files.** Where practical, generate them locally and add them to `.gitignore`.
-- **Outputs.** Where practical, write final tables, figures, and data to one folder so they can be exported together.
+- **Outputs.** Write final tables, figures, and data to one folder so they can be exported together (store in W2ID/data_outputs/pretax-dina/region).
 - **Credentials.** Keep passwords, API keys, and other secrets out of Git. If you store them in a document, save it locally in your region’s `confidential/` folder. Git ignores everything there except the `.gitkeep` placeholder.
 
 ## Example regional folder
