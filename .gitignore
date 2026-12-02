@@ -3,6 +3,10 @@
 #/example-region/inputs/
 #/example-region/intermediate/
 
+/Sub_Saharan_Africa/inputs/
+/Sub_Saharan_Africa/intermediate/
+/Sub_Saharan_Africa/outputs/
+
 # Keep passwords, API keys, and other secrets out of Git.
 # Store any local document containing secrets in your region's confidential/ folder.
 **/confidential/**
